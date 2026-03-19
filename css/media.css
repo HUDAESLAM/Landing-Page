@@ -1,0 +1,81 @@
+@media screen and (max-width: 790px) {
+  .menu-icon {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .flex {
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin-top: 20px;
+    font-size: 18px;
+  }
+
+  .flex .brandName {
+    font-size: 20px;
+  }
+
+
+  .feature {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+  }
+
+  #navLinks {
+    display: none;
+    flex-direction: column;
+    top: 60px;
+    right: 0;
+    background-color: rgba(255, 252, 252, 0.3);
+    width: 200px;
+    padding: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: 0.3s;
+  }
+
+
+  #navLinks li {
+    padding: 10px 0;
+  }
+
+  #navLinks.active {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  ul li {
+    padding: 0;
+  }
+
+  .btn {
+    display: none;
+  }
+
+  .image {
+    margin-top: 50px;
+    height: auto;
+    padding: 20px 10px;
+    align-items: center;
+  }
+
+  img {
+    width: 100%;
+    max-width: 300px;
+    border-width: 10px;
+  }
+
+  .elements {
+    flex-direction: column;
+  }
+
+  .benefit .contain p {
+    font-size: 20px;
+  }
+}

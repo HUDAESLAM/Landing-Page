@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/Style.css" />
+    <link rel="stylesheet" href="css/media.css" />
+    <title>Landing Page</title>
+  </head>
+  <body>
+    <div class="nav">
+      <div class="container">
+        <div class="flex">
+          <div class="brandName">Area</div>
+          <div class="menu-icon" onclick="toggleMenu()">☰</div>
+          <div class="feature">
+            <ul id="navLinks">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#benefits">Benefits</a></li>
+              <li><a href="#contact">Contact us</a></li>
+            </ul>
+          </div>
+          <div>
+            <button class="btn"><a href="#benefits">Learn more</a></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container fade-in" id="home">
+      <h1>Browse everything.</h1>
+
+      <div class="image">
+        <img src="/imgs/area.jpg" alt="headPic" />
+      </div>
+    </div>
+
+    <div class="benefit" id="benefits">
+      <hr />
+      <div class="contain fade-in">
+        <span>Benefits</span>
+        <p>We’ve cracked the code.</p>
+        <span>Area provides real insights, without the data overload. </span>
+      </div>
+      <hr />
+
+      <div class="elements fade-in">
+        <div class="insights">
+          <p>Amplify Insights</p>
+          <span
+            >Unlock data-driven decisions with comprehensive analytics,
+            revealing key opportunities for strategic regional growth.</span
+          >
+        </div>
+        <div class="global">
+          <p>Control Your Global Presence</p>
+          <span
+            >Manage and track satellite offices, ensuring consistent performance
+            and streamlined operations everywhere.</span
+          >
+        </div>
+
+        <div class="language">
+          <p>Remove Language Barriers</p>
+          <span
+            >Adapt to diverse markets with built-in localization for clear
+            communication and enhanced user experience.</span
+          >
+        </div>
+
+        <div class="growth">
+          <p>Visualize Growth</p>
+          <span
+            >Generate precise, visually compelling reports that illustrate your
+            growth trajectories across all regions.
+          </span>
+        </div>
+      </div>
+      <hr />
+    </div>
+
+    <div class="contact-us fade-in" id="contact">
+      <div class="container">
+        <h3>Contact Us</h3>
+        <div class="lines"></div>
+        <form>
+          <div class="container-form">
+            <div class="inputs">
+              <input name="Fname" type="text" placeholder="Name" required />
+              <input name="Email" type="email" placeholder="Email" required />
+            </div>
+            <input name="Subject" type="text" placeholder="Subject" required />
+            <textarea
+              name="message"
+              id="msg"
+              placeholder="Message for me"
+            ></textarea>
+            <button>Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <div class="content">
+          <div class="text">
+            <p>All Rights Reserved</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
